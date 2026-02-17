@@ -1,0 +1,6 @@
+[submodule "MC504-trabalho-1"]
+	path = MC504-trabalho-1
+	url = https://github.com/biammoreira/MC504-trabalho-1
+[submodule "MC504-trabalho-2"]
+	path = MC504-trabalho-2
+	url = https://github.com/biammoreira/MC504-trabalho-2
